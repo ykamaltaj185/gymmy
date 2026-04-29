@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{% block title %}IRONPULSE | Premium Gym{% endblock %}</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar" id="navbar">
+        <a class="brand" href="#top" aria-label="Go to top">
+          <span class="brand-mark"></span>
+          <span class="brand-text">IRONPULSE</span>
+        </a>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+
+        <div class="nav-links" id="navLinks">
+          <a href="#top">Home</a>
+          <a href="#services">Services</a>
+          <a href="#trainers">Trainers</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">{% block content %}{% endblock %}</main>
+
+    <footer class="footer" id="contact">
+      <div class="container footer-grid">
+        <div>
+          <div class="footer-brand">
+            <span class="brand-mark"></span>
+            <span class="brand-text">IRONPULSE</span>
+          </div>
+          <p class="muted">
+            A premium training experience built for real results—strength, conditioning, and community.
+          </p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p class="muted">123 Fitness Ave, New York, NY</p>
+          <p class="muted">+1 (555) 010-2026</p>
+          <p class="muted">hello@ironpulse.example</p>
+        </div>
+        <div>
+          <h4>Hours</h4>
+          <p class="muted">Mon–Fri: 5am–11pm</p>
+          <p class="muted">Sat: 7am–9pm</p>
+          <p class="muted">Sun: 8am–8pm</p>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span class="muted">© {{ 2026 }} IRONPULSE. All rights reserved.</span>
+      </div>
+    </footer>
+
+    <div class="modal" id="videoModal" aria-hidden="true">
+      <div class="modal-overlay" data-close-modal="true"></div>
+      <div class="modal-panel" role="dialog" aria-modal="true" aria-label="Video player">
+        <button class="modal-close" id="modalClose" aria-label="Close video">×</button>
+        <div class="modal-video">
+          <iframe
+            id="videoFrame"
+            width="560"
+            height="315"
+            src=""
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      window.STRIPE_PUBLISHABLE_KEY = "{{ stripe_publishable_key|default('') }}";
+    </script>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+  </body>
+</html>
+

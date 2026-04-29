@@ -1,0 +1,262 @@
+{% extends "base.html" %}
+
+{% block title %}IRONPULSE | Premium Gym{% endblock %}
+
+{% block content %}
+  <section class="hero" aria-label="Hero">
+    <div class="hero-media" aria-hidden="true"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="container hero-content">
+      <div class="hero-left" data-aos="fade-up" data-aos-duration="900">
+        <div class="pill">
+          <span class="dot"></span>
+          Premium Training • Modern Facility • Elite Coaches
+        </div>
+
+        <h1>STRONGER TODAY. BETTER TOMORROW.</h1>
+        <p class="hero-sub">
+          Train with purpose. Build unstoppable strength, sharpen your mindset, and join a community that refuses average.
+        </p>
+
+        <div class="hero-cta">
+          <button class="btn btn-primary" id="joinNowBtn" type="button">
+            Join Now <span class="btn-badge">${{ membership_price_usd }}</span>
+          </button>
+          <a class="btn btn-ghost" href="#book">Book a Free Trial</a>
+        </div>
+
+        <div class="stats" data-aos="fade-up" data-aos-delay="150">
+          <div class="stat-card">
+            <div class="stat-num">25K+</div>
+            <div class="stat-label">Members Transformed</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">12</div>
+            <div class="stat-label">Elite Trainers</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">4.9★</div>
+            <div class="stat-label">Average Rating</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right" data-aos="fade-left" data-aos-duration="900">
+        <button class="play" id="playBtn" type="button" aria-label="Play Reel">
+          <span class="play-ring"></span>
+          <span class="play-icon">▶</span>
+          <span class="play-text">Play Reel</span>
+          <span class="play-tooltip">Watch Our Story</span>
+        </button>
+
+        <div class="hero-card">
+          <div class="hero-card-top">
+            <span class="tag">New</span>
+            <span class="muted">Performance Program</span>
+          </div>
+          <div class="hero-card-body">
+            <h3>8-Week Strength Reset</h3>
+            <p class="muted">
+              A guided plan combining hypertrophy, conditioning, and recovery—built for busy schedules.
+            </p>
+            <div class="hero-card-metrics">
+              <div><strong>3x</strong><span class="muted">/week</span></div>
+              <div><strong>60</strong><span class="muted">min</span></div>
+              <div><strong>All</strong><span class="muted">levels</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services" aria-label="Services">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <h2>Services Built for Results</h2>
+        <p class="muted">
+          Choose a lane—or combine them. Our coaches tailor your training around strength, performance, and longevity.
+        </p>
+      </div>
+
+      <div class="grid cards-3">
+        <article class="card" data-aos="fade-up" data-aos-delay="50">
+          <div class="card-icon">🏋️</div>
+          <h3>Strength Training</h3>
+          <p class="muted">Progressive programming, perfect form, measurable PRs.</p>
+        </article>
+        <article class="card" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-icon">⚡</div>
+          <h3>HIIT & Conditioning</h3>
+          <p class="muted">High-intensity sessions designed to torch fat and build engine.</p>
+        </article>
+        <article class="card" data-aos="fade-up" data-aos-delay="150">
+          <div class="card-icon">🧘</div>
+          <h3>Mobility & Recovery</h3>
+          <p class="muted">Move better, lift safer, recover faster with guided sessions.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="trainers" aria-label="Trainers">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <h2>Meet Your Coaches</h2>
+        <p class="muted">Certified experts. Real-world experience. Relentless attention to detail.</p>
+      </div>
+
+      <div class="grid cards-3">
+        <article class="card trainer" data-aos="fade-up" data-aos-delay="60">
+          <div class="trainer-img">
+            <img
+              src="{{ url_for('static', filename='images/trainer-1.png') }}"
+              alt="Coach Jordan Hale"
+              loading="lazy"
+            />
+          </div>
+          <div class="trainer-body">
+            <h3>Jordan Hale</h3>
+            <p class="muted">Strength & Powerlifting</p>
+          </div>
+        </article>
+        <article class="card trainer" data-aos="fade-up" data-aos-delay="120">
+          <div class="trainer-img">
+            <img
+              src="{{ url_for('static', filename='images/trainer-2.png') }}"
+              alt="Coach Mia Santos"
+              loading="lazy"
+            />
+          </div>
+          <div class="trainer-body">
+            <h3>Mia Santos</h3>
+            <p class="muted">Conditioning & HIIT</p>
+          </div>
+        </article>
+        <article class="card trainer" data-aos="fade-up" data-aos-delay="180">
+          <div class="trainer-img">
+            <img
+              src="{{ url_for('static', filename='images/trainer-3.png') }}"
+              alt="Coach Ezra Kim"
+              loading="lazy"
+            />
+          </div>
+          <div class="trainer-body">
+            <h3>Ezra Kim</h3>
+            <p class="muted">Mobility & Athletic Rehab</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="pricing" aria-label="Pricing">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <h2>Simple, Premium Membership</h2>
+        <p class="muted">Everything you need to level up. Cancel anytime in test mode.</p>
+      </div>
+
+      <div class="pricing" data-aos="fade-up" data-aos-delay="80">
+        <div class="pricing-card">
+          <div class="pricing-top">
+            <h3>Monthly</h3>
+            <div class="price">
+              <span class="price-main">${{ membership_price_usd }}</span>
+              <span class="muted">/month</span>
+            </div>
+          </div>
+
+          <ul class="pricing-list">
+            <li>24/7 facility access</li>
+            <li>Unlimited classes</li>
+            <li>1 trainer consult / month</li>
+            <li>Personalized program</li>
+          </ul>
+
+          <div class="pricing-actions">
+            <button class="btn btn-primary btn-wide" id="joinNowBtn2" type="button">Join Now</button>
+            <a class="btn btn-ghost btn-wide" href="#book">Book a Free Trial</a>
+          </div>
+
+          <p class="muted tiny">Payments use Stripe Checkout (test keys placeholders).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-label="Testimonials">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <h2>Results People Feel</h2>
+        <p class="muted">A culture of consistency. A standard of excellence.</p>
+      </div>
+
+      <div class="grid cards-3">
+        <article class="card quote" data-aos="fade-up" data-aos-delay="70">
+          <p>“Best coaching I’ve had. My lifts skyrocketed and my shoulders finally feel healthy.”</p>
+          <div class="quote-by muted">— Alex R.</div>
+        </article>
+        <article class="card quote" data-aos="fade-up" data-aos-delay="130">
+          <p>“The vibe is premium and focused. Every session feels intentional.”</p>
+          <div class="quote-by muted">— Priya S.</div>
+        </article>
+        <article class="card quote" data-aos="fade-up" data-aos-delay="190">
+          <p>“Dropped 18 pounds and gained confidence. I’m locked in for life.”</p>
+          <div class="quote-by muted">— Marcus T.</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="book" aria-label="Booking">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <h2>Book a Free Trial</h2>
+        <p class="muted">Pick a date, choose a service, and we’ll confirm by email.</p>
+      </div>
+
+      <div class="booking" data-aos="fade-up" data-aos-delay="60">
+        <form class="form" action="{{ url_for('book') }}" method="post">
+          <div class="form-row">
+            <label>
+              <span>Name</span>
+              <input name="name" type="text" placeholder="Your name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input name="email" type="email" placeholder="you@example.com" required />
+            </label>
+          </div>
+          <div class="form-row">
+            <label>
+              <span>Date</span>
+              <input name="date" type="date" required />
+            </label>
+            <label>
+              <span>Service</span>
+              <select name="service" required>
+                <option value="" disabled selected>Select a service</option>
+                <option>Strength Training</option>
+                <option>HIIT & Conditioning</option>
+                <option>Mobility & Recovery</option>
+                <option>Personal Training</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Book a Free Trial</button>
+            <button class="btn btn-ghost" id="joinFromBookBtn" type="button">Join Now</button>
+          </div>
+
+          {% if request.args.get("booked") == "1" %}
+            <div class="form-success" role="status">Booking saved. We’ll reach out shortly.</div>
+          {% endif %}
+        </form>
+      </div>
+    </div>
+  </section>
+{% endblock %}
+

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="0.55" stop-color="#121A33"/>
+      <stop offset="1" stop-color="#0B0F1B"/>
+    </linearGradient>
+    <radialGradient id="r" cx="35%" cy="30%" r="65%">
+      <stop offset="0" stop-color="#A3FF12" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#A3FF12" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="b" cx="80%" cy="25%" r="70%">
+      <stop offset="0" stop-color="#12D6FF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#12D6FF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="noise">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="
+        1 0 0 0 0
+        0 1 0 0 0
+        0 0 1 0 0
+        0 0 0 .06 0"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#g)"/>
+  <rect width="1600" height="900" fill="url(#r)"/>
+  <rect width="1600" height="900" fill="url(#b)"/>
+
+  <g opacity="0.9">
+    <path d="M250 620c120-110 215-165 310-165 120 0 190 80 310 80 115 0 215-55 430-220"
+          fill="none" stroke="rgba(236,240,255,0.14)" stroke-width="10" stroke-linecap="round"/>
+    <path d="M310 670c150-145 260-210 390-210 160 0 250 95 420 95 150 0 290-70 480-250"
+          fill="none" stroke="rgba(163,255,18,0.18)" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <g opacity="0.75">
+    <circle cx="1240" cy="260" r="120" fill="rgba(18,214,255,0.10)"/>
+    <circle cx="360" cy="260" r="160" fill="rgba(163,255,18,0.08)"/>
+  </g>
+
+  <rect width="1600" height="900" filter="url(#noise)" opacity="0.9"/>
+</svg>

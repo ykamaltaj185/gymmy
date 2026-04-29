@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#070a0f"/>
+      <stop offset="0.55" stop-color="#121b33"/>
+      <stop offset="1" stop-color="#0b1020"/>
+    </linearGradient>
+    <radialGradient id="glowB" cx="32%" cy="22%" r="75%">
+      <stop offset="0" stop-color="#12D6FF" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#12D6FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowG" cx="76%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#A3FF12" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#A3FF12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10172b"/>
+      <stop offset="1" stop-color="#0c1020"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glowB)"/>
+  <rect width="1600" height="900" fill="url(#glowG)"/>
+
+  <g transform="translate(0,8)">
+    <!-- hair -->
+    <path d="M620 340c10-140 122-230 252-230 132 0 230 76 250 210 10 70-6 154-30 208-26-54-88-90-170-102-128-18-220 34-302 122-12-60-10-148 0-208z"
+          fill="#121622"/>
+    <!-- face -->
+    <ellipse cx="820" cy="370" rx="176" ry="212" fill="#f2c0a2"/>
+    <path d="M674 338c30 46 78 74 138 84 106 16 206-6 296-70-14-106-106-178-234-178-118 0-208 62-200 164z"
+          fill="#121622" opacity="0.9"/>
+
+    <!-- facial features -->
+    <ellipse cx="760" cy="395" rx="16" ry="11" fill="#1b1e2a"/>
+    <ellipse cx="875" cy="395" rx="16" ry="11" fill="#1b1e2a"/>
+    <path d="M720 370c28-22 60-28 96-12" fill="none" stroke="#1b1e2a" stroke-width="10" stroke-linecap="round" opacity="0.75"/>
+    <path d="M915 370c-28-22-60-28-96-12" fill="none" stroke="#1b1e2a" stroke-width="10" stroke-linecap="round" opacity="0.75"/>
+    <path d="M820 410c-12 22-12 42 2 58" fill="none" stroke="#c58f73" stroke-width="10" stroke-linecap="round"/>
+    <path d="M768 475c30 22 66 22 98 0" fill="none" stroke="#b86c6f" stroke-width="12" stroke-linecap="round"/>
+
+    <!-- top -->
+    <path d="M520 860c36-208 150-310 292-350 56 52 122 70 198 0 142 44 256 142 292 350H520z" fill="url(#top)"/>
+    <path d="M650 565c44 40 106 62 170 62s126-22 170-62" fill="none" stroke="rgba(18,214,255,0.35)" stroke-width="10" stroke-linecap="round"/>
+  </g>
+</svg>
